@@ -5,13 +5,13 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6467b6dc-d43a-4f57-8361-a82a72b47d8c" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/Matrices/EjercicioJardinFloreciente.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Matrices/Laberinto.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../.idea/.gitignore" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/../.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../.idea/modules.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/out/production/Tema2/Matrices/Ejercicio16.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Tema2/Matrices/Ejercicio16.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Matrices/Ejercicio16.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Matrices/Ejercicio16.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Matrices/EjercicioJardinFloreciente.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Matrices/EjercicioJardinFloreciente.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../main/.idea/workspace.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/../out/production/Tema2/Ejercicio1Relacion1/Ejercicio1.class" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/../out/production/Tema2/Ejercicio1Relacion1/Ejercicio2.class" beforeDir="false" />
@@ -113,6 +113,8 @@
     "Application.Ejercicio5.executor": "Run",
     "Application.Ejercicio6.executor": "Run",
     "Application.Ejercicio9.executor": "Debug",
+    "Application.EjercicioJardinFloreciente.executor": "Run",
+    "Application.Laberinto.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",

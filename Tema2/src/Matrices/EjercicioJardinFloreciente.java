@@ -1,10 +1,19 @@
 package Matrices;
 
 public class EjercicioJardinFloreciente {
+    // Constantes:
+    static final int FLOR = 1;
+    static final int AGUA = 2;
+    static final int ABEJA = 5;
+    static final int MALAHIERBA = 3;
+    static final int GUSANO = 4;
+
+    // Booleanos
     static boolean agua = false;
     static boolean abeja = false;
     static boolean malaHierba = false;
     static boolean hayGusano = false;
+
     public static void main(String[] args) {
         boolean florece = false;
         int[][] jardin = {
@@ -27,31 +36,17 @@ public class EjercicioJardinFloreciente {
 
         for (int i = 0; i < jardin.length; i++) {
             for (int j = 0; j < jardin[i].length; j++) {
-                if (jardin[i][j] == 0) {
+                if (jardin[i][j] != FLOR) {
                     continue;
                 }
-
-                if (jardin[i][j] == 1) {
-                    if (hayMalaHierba(jardin, i, j)) {
-                        if (hayGusano(jardin, i, j)) {
-                            if (hayAgua(jardin, i, j)) {
-                                if (hayAbeja(jardin, i, j)) {
-                                    florece = true;
-                                }
-                            }
-                        } else {
-                            continue;
-                        }
-                    } else {
-                        if (hayAgua(jardin, i, j)) {
-                            if (hayAbeja(jardin, i, j)) {
-                                florece = true;
-                            }
-                        }
-                    }
+                if (hayAbeja(jardin, i, j) && hayAgua(jardin, i, j) && (!hayMalaHierba(jardin, i, j) || hayGusano(jardin, i, j))) {
+                    florece = true;
                 }
+
+
+
                 if (florece) {
-                    System.out.printf("La flor de la posicion %d,%d florecera%n", i, j);
+                    System.out.println("La flor de la posicion " + i + "," + j + " florecera");
                     florece = false;
                 }
             }
@@ -64,51 +59,51 @@ public class EjercicioJardinFloreciente {
             for (int l = j - 1; l <= j + 1; l++) {
                 // Comprobar que la posición existe
                 if (k >= 0 && k < matriz.length && l >= 0 && l < matriz[0].length) {
-                    if (matriz[k][l] == 2) {
-                        agua = true;
+                    if (matriz[k][l] == AGUA) {
+                        return true;
                     }
                 }
             }
         }
-        return agua;
+        return false;
     }
 
     static public boolean hayAbeja(int[][] matriz, int i, int j) {
         for (int k = i - 3; k <= i + 3; k++) {
             for (int l = j - 3; l <= j + 3; l++) {
                 if (k >= 0 && k < matriz.length && l >= 0 && l < matriz[0].length) {
-                    if (matriz[k][l] == 5) {
-                        abeja = true;
+                    if (matriz[k][l] == ABEJA) {
+                        return true;
                     }
                 }
             }
         }
-        return abeja;
+        return false;
     }
 
     static public boolean hayMalaHierba(int[][] matriz, int i, int j) {
         for (int k = i - 1; k <= i + 1; k++) {
             for (int l = j - 1; l <= j + 1; l++) {
                 if (k >= 0 && k < matriz.length && l >= 0 && l < matriz[0].length) {
-                    if (matriz[k][l] == 3) {
-                        malaHierba = true;
+                    if (matriz[k][l] == MALAHIERBA) {
+                        return true;
                     }
                 }
             }
         }
-        return malaHierba;
+        return false;
     }
 
     static public boolean hayGusano(int[][] matriz, int i, int j){
         for (int k = i - 1; k <= i + 1; k++) {
             for (int l = j - 1; l <= j + 1; l++) {
                 if (k >= 0 && k < matriz.length && l >= 0 && l < matriz[0].length) {
-                    if (matriz[k][l] == 4) {
-                        hayGusano = true;
+                    if (matriz[k][l] == GUSANO) {
+                        return true;
                     }
                 }
             }
         }
-        return hayGusano;
+        return false;
     }
 }

@@ -57,45 +57,41 @@ public class Laberinto {
                  */
                 case IZQUIERDA: {
                     // Moverse a la izquierda es desplazarse una columna hacia la izquierda
-                    if (LABERINTO[fila][col] < LABERINTO.length) {
+                    if (col-1 < 0 || LABERINTO[fila][col-1] == OBSTACULO) {
                         System.out.println(MENSAJE_MOVIMIENTO_PROHIBIDO);
                     } else {
-                        if (LABERINTO[fila][col -1] != OBSTACULO) {
-                            col --;
-                        }
+                            col--;
+
                     }
                     break;
                 }
                 case DERECHA: {
                     // Moverse hacia la derecha es desplazarse una columna hacia la derecha
-                    if (LABERINTO[fila][col] < LABERINTO.length) {
+                    if (col+1 < LABERINTO[fila].length || LABERINTO[fila][col+1] == OBSTACULO) {
                         System.out.println(MENSAJE_MOVIMIENTO_PROHIBIDO);
                     } else {
-                        if (LABERINTO[fila][col +1] != OBSTACULO) {
                             col++;
-                        }
+
                     }
                     break;
                 }
                 case ARRIBA: {
                     // Moverse hacia arriba es decrementar una fila
-                    if (LABERINTO[fila][col] < LABERINTO.length) {
+                    if (fila-1 < 0 || LABERINTO[fila-1][col] == OBSTACULO) {
                         System.out.println(MENSAJE_MOVIMIENTO_PROHIBIDO);
-                    } else {
-                        if (LABERINTO[fila -1][col] != OBSTACULO) {
-                            fila --;
-                        }
+                    } else  {
+                            fila--;
+
                     }
                     break;
                 }
                 case ABAJO: {
                     // Moverse hacia abajo es incrementar una fila
-                    if (LABERINTO[fila][col] < LABERINTO.length) {
+                    if (fila+1 <= LABERINTO.length || LABERINTO[fila+1][col] == OBSTACULO) {
                         System.out.println(MENSAJE_MOVIMIENTO_PROHIBIDO);
                     } else {
-                        if (LABERINTO[fila +1][col] != OBSTACULO) {
-                            fila ++;
-                        }
+                            fila++;
+
                     }
                     break;
                 }
@@ -106,14 +102,11 @@ public class Laberinto {
              * Vamos a comprobar ahora si está en la salida
              */
 
-//            if (LABERINTO[fila][col] == LABERINTO[FILA_SALIDA][COLUMNA_SALIDA]) {
-//                salida = true;
-//            }
-//
-//            if (salida) {
-//                System.out.println("Enhorabuena has finalizado el laberinto");
-//                break;
-//            }
+            if (fila == FILA_SALIDA && col == COLUMNA_SALIDA) {
+                System.out.println("Enhorabuena has finalizado el laberinto");
+                salida = true;
+            }
+
 
 
         }

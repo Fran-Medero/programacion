@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="6467b6dc-d43a-4f57-8361-a82a72b47d8c" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Matrices/Laberinto.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Matrices/Laberinto.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../main/.idea/workspace.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/Tema2/Ejercicio1Relacion1/Ejercicio1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/Tema2/Ejercicio1Relacion1/Ejercicio2.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/Tema2/Ejercicio1Relacion1/Ejercicio3.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/Tema2/Ejercicio1Relacion1/Ejercicio4.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/Tema2/Ejercicio1Relacion1/MiEntradaSalida.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/Tema2/Ejercicio1Relacion1/numerosAleatorios.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/Tema2/Main.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/BucleDoWhile.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/BucleFor.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/Conversion.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/Eje10Solicitar.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/Eje2Multiplicar.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/Eje3ParImpar.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/Eje4Positivo.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/Eje5Negativo.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/Eje6Enteros.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/Eje7Solicite.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/Eje8SN.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/Eje9perfecto.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/EjeMultiplos.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/Ejercicio1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/Ejercicio2.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/EjercicioProblema4.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/Ejercicios/NumeroInversa.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/Ejercicios/Relacion1.2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/Ejercicios/media.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/NumeroSecreto.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/Practica2.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/Practica3.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/Practica4.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/Practica5.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/Practica6.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/Problema2.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/Problema3.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/Problema4.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/Problema5.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/Problema6.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/Problema7.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/ProblemasJava3.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/Prueba1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/arbolnavidad.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/basexexponente.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/borde.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/calcularproducto.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/cuadradobucle.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/cuentapositivos.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/edades.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/ejemploBucle.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/menoramayor.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/multiplo.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/notasAlumnos.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/numerodecifras.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/numerosPrimos.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/paroimpar.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/practicas1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/rectangulobucle.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/sumas.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/tablamultiplicar.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../out/production/programacion/todosLosDivisores.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../programacion.iml" beforeDir="false" afterPath="$PROJECT_DIR$/../programacion.iml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="3Lg6xxRvpbBahYhCidqs4AHn12H" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Ejercicio1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Ejercicio10.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Ejercicio11.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Ejercicio12.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Ejercicio13.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Ejercicio14.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Ejercicio15.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Ejercicio16.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Ejercicio3.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Ejercicio4.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Ejercicio5.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Ejercicio6.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Ejercicio9.executor&quot;: &quot;Debug&quot;,
+    &quot;Application.EjercicioJardinFloreciente.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Laberinto.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Alumno/Desktop/Desarrollo/Programacion/Tema2&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.editor&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="Ejercicio1Relacion1" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="6467b6dc-d43a-4f57-8361-a82a72b47d8c" name="Changes" comment="" />
+      <created>1793863615927</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1793863615927</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>

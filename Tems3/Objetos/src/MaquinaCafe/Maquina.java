@@ -3,20 +3,33 @@ package MaquinaCafe;
 import utils.MiEntradaSalida;
 
 public class Maquina {
+    public static final int MAX_VALUE_CAFE = 50;
+    public static final int MAX_VALUE_LECHE = 50;
+    public static final int MAX_VALUE_VASOS = 80;
+
+    public static final double PRECIO_CAFE = 1;
+    public static final double PRECIO_LECHE = 0.8;
+    public static final double PRECIO_VASOS = 1.5;
 
     private int cafe;
     private int leche;
     private int vasos;
     private double monedero;
 
-    //Creamos el constructor.
+    /**
+     * Constructor que asigna un saldo por defecto.
+     */
     public Maquina() {
-        cafe = 50;
-        leche = 50;
-        vasos = 80;
-        monedero = 0;
+        this.monedero = 20;
     }
 
+    /**
+     * Constructor que asigna el saldo de la máquina.
+     * @param monedero dinero con el que inicializa la máquina.
+     */
+    public Maquina(double monedero) {
+
+    }
     public int getVasos() {
         return vasos;
     }

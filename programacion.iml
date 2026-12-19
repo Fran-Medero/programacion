@@ -5,6 +5,7 @@
     <content url="file://$MODULE_DIR$">
       <sourceFolder url="file://$MODULE_DIR$/Tema1/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Tema2/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Tems3/Objetos/src" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
